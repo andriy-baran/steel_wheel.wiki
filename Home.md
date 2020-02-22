@@ -1,0 +1,24 @@
+Welcome to the steel_wheel wiki!
+
+We glad to see that you are interested in our movement for a better development experience.
+
+Here you'll find explanations of basic concepts required to use a new approach in everyday development.
+
+1. Composites
+    
+    1. Objects compositions
+        * Rail
+        * Operation
+        * Feature
+    2. New functions
+       * Cascade wrapping with a delegation
+
+2. Application of composites
+    
+    1. Web frameworks 
+    2. General-purpose software 
+
+3. Big idea
+    1. A framework-agnostic codebase
+    2. Truly isolated testing
+    3. New ruby based languages 
