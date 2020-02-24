@@ -103,5 +103,5 @@ class Town
   end
 end
 ```
-Now, this class can serve many purposes we want, because all the components are in one place and easy to extend. S
+Now, this class can serve many purposes we want, because all the components are in one place and easy to extend.
 As you see this is a good tool for sketching a new library. Also, we'll show some very handy classes for web development
