@@ -4,7 +4,7 @@ We glad to see that you are interested in our movement for a better development 
 
 Here you'll find explanations of basic concepts required to use a new approach in everyday development.
 
-1. Composites
+1. [Composites](https://github.com/andriy-baran/steel_wheel/wiki/Composites)
     
     1. Objects compositions
         * Rail
