@@ -7,7 +7,7 @@ Here you'll find explanations of basic concepts required to use a new approach i
 1. [Composites](https://github.com/andriy-baran/steel_wheel/wiki/Composites)
     
     1. Objects compositions
-        * Rail
+        * [Rail](https://github.com/andriy-baran/steel_wheel/wiki/Rail)
         * Operation
         * Feature
     2. New functions
