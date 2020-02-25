@@ -1,0 +1,7 @@
+You might be familiar with concept of **Railway oriented programming **. This is technique came from functional programming.
+In few words this approach means that you should have a success track of small sequential procedures and error track which is activated when one of procedures in a success track can't be completed because of errors. 
+
+There is no implementation of this concept in **OOP** fashion, but the idea feats this paradigm well. If, instead of small procedures we put an objects that can check their states. We are one step closer to desired effect. Next you might noticed that we have a contradiction between how data are handled in **FP** and **OOP**. Small procedures just pass all the context to the next procedure in a sequence. How we are going to solve this? The most convenient way **OOP** give us is _delegation_. 
+
+Our objects, that take responsibility for some cohered data sets, and procedures, that operate over them, in addition armed with possibility to check a validity of the data they hold, should also provide an access for all their attributes and results of transformations made upon this data. This artifacts will be encapsulated by the next object in a sequence, using decoration technique. As results with every valid object in a sequence, more data will aggregated, and more procedures will be ready for execution. Final object will own everything needed for achieving desired results. If object with invalid state were detected, we should stop further decoration and handle error. 
+
