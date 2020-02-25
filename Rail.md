@@ -19,10 +19,5 @@ class Rail
   include SteelWheel::Composite[:controllers]
   include SteelWheel::Composite[:inputs]
   include SteelWheel::Composite[:outputs]
-
-  input :params, base_class: SteelWheel::Params
-  controller :context, base_class: SteelWheel::Context
-  controller :action, base_class: SteelWheel::Action
-  output :json, base_class: SteelWheel::Operation::Result
 end
 ```
