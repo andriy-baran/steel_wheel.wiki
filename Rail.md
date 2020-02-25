@@ -11,7 +11,7 @@ This is a composition of objects inspired by biological cells. As you understand
 
 First of all, each cell has a membrane that separates internal and external environments. Secondly, the membrane has many inputs and outputs, that help a cell to adapt to the external environment. A cell itself is represented by an internal state and a purpose to serve. Besides, it has different strategies to achieve the purpose. Finally, a cell can give off something into an external environment and get something from it. All these characteristics give us basic design rules for the new pattern. 
 
-# Rail composite
+## Rail composite
 
 Resuming everything above we can create a class that will implement the **Railway oriented programming** approach in **OO** fashion based on **Cell Pattern**.
 ```ruby
