@@ -14,3 +14,15 @@ First of all, each cell has a membrane that separates internal and external envi
 # Rail composite
 
 Resuming everything above we can create a class that will implement the **Railway oriented programming** approach in **OO** fashion based on **Cell Pattern**.
+```ruby
+class Rail
+  include SteelWheel::Composite[:controllers]
+  include SteelWheel::Composite[:inputs]
+  include SteelWheel::Composite[:outputs]
+
+  input :params, base_class: SteelWheel::Params
+  controller :context, base_class: SteelWheel::Context
+  controller :action, base_class: SteelWheel::Action
+  output :json, base_class: SteelWheel::Operation::Result
+end
+```
