@@ -1,5 +1,6 @@
 ## Railway programming in OOP
-
+Please see the section "[Cascade wrapping with a delegation
+](https://github.com/andriy-baran/steel_wheel/wiki/Cascade-wrapping-with-a-delegation)"
 
 ## Cell pattern
 This is a composition of objects inspired by biological cells. As you understand this very naive naming approach is just a metaphor intended to help you understand the essence of this pattern. 
