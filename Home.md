@@ -11,7 +11,7 @@ Here you'll find explanations of basic concepts required to use a new approach i
         * Operation
         * Feature
     2. New functions
-       * Cascade wrapping with a delegation
+       * [Cascade wrapping with a delegation](https://github.com/andriy-baran/steel_wheel/wiki/Cascade-wrapping-with-a-delegation)
 
 2. Application of composites
     
