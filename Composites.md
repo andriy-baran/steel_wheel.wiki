@@ -58,7 +58,7 @@ class Town
     end
   end
 
-  school_building init: ->(klass, value){klass.new(value, 250} do
+  school_building init: ->(klass, value){klass.new(value, 250)} do
     def discount
       0.5
     end
