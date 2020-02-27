@@ -36,7 +36,7 @@ class Town
   # Registration
   building :shopping_mall, base_class: Building
   building :post_office, base_class: Building
-  building :railway_station
+  building :railway_station, init: ->(klass, *attrs){ klass.new(200, 300)}
   building :school, base_class: Building
   infrastructure :electricity
   infrastructure :water
@@ -58,7 +58,7 @@ class Town
     end
   end
 
-  school_building do
+  school_building init: ->(klass, value){klass.new(value, 250} do
     def discount
       0.5
     end
@@ -82,14 +82,14 @@ class Town
     end
   end
 ```
-These methods were dynamically generated and this is also a part of the DSL. This will create new classes inherite d from the corresponding base classes add some new methods to each of them. `Note: there are different syntaxes for this purpose`
+These methods were dynamically generated and this is also a part of the DSL. This will create new classes inherited from the corresponding base classes add some new methods to each of them. `Note: there are different syntaxes for this purpose`
 ```ruby
 class Town
   def self.pay_this_month
-    shopping_mall = shopping_mall_building_class.new(500, 300)
-    post_office = post_office_building_class.new(50, 20)
-    school = school_building_class.new(300, 250)
-    railway_station = railway_station_building_class.new(200, 300)
+    shopping_mall = new_shopping_mall_building_instance(500, 300)
+    post_office = new_post_office_building_instance(50, 20)
+    school = new_school_building_instance(300) # init block on activation
+    railway_station = new_railway_station_building_instance # init block on definition
 
     buidings = [town_hall, post_office, school, railway_station]
 
