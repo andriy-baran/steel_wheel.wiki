@@ -6,11 +6,12 @@ Here you'll find explanations of basic concepts required to use a new approach i
 
 1. [Composites](https://github.com/andriy-baran/steel_wheel/wiki/Composites)
     
-    1. Objects compositions
+    1. Component lifecycle
+    2. Objects compositions
         * [Rail](https://github.com/andriy-baran/steel_wheel/wiki/Rail)
         * Operation
         * Feature
-    2. New functions
+    3. New functions
        * [Cascade wrapping with a delegation](https://github.com/andriy-baran/steel_wheel/wiki/Cascade-wrapping-with-a-delegation)
 
 2. Application of composites
