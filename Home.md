@@ -6,8 +6,8 @@ Here you'll find explanations of basic concepts required to use a new approach i
 
 1. [Composites](https://github.com/andriy-baran/steel_wheel/wiki/Composites)
     
-    1. Component lifecycle
-    2. Objects compositions
+    1. [Component lifecycle](https://github.com/andriy-baran/steel_wheel/wiki/Component-lifecycle)
+    2. [Composite classes](https://github.com/andriy-baran/steel_wheel/wiki/Composite-classes)
         * [Rail](https://github.com/andriy-baran/steel_wheel/wiki/Rail)
         * Operation
         * Feature
