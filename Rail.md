@@ -1,3 +1,5 @@
+## Linked lists
+If you have a computer science background you definitely familiar with the concept of this data structure. Basically it has nodes, links between them and a pointer to head element. We are going to extend the linked list concept for the purpose of data flow control  
 ## Railway programming in OOP
 Please see the section "[Cascade wrapping with a delegation
 ](https://github.com/andriy-baran/steel_wheel/wiki/Cascade-wrapping-with-a-delegation)"
