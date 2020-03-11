@@ -1,6 +1,6 @@
 Basically, the Operation class is a successor of a [Rail](https://github.com/andriy-baran/steel_wheel/wiki/Rail), moreover, it holds some number of instances of the [Rail](https://github.com/andriy-baran/steel_wheel/wiki/Rail). It has one specific role is to give the way to compose different flows by combining several [Rail](https://github.com/andriy-baran/steel_wheel/wiki/Rail) objects. This ability is provided via **branches** and **dispatch nodes**. 
 
-**Dispatch nodes** operate on the current context to define which branch should be activated and do not add any data or functions to it. They pick the corresponding branch, execute it, and push the resulted context to the next step. If an error happens on any step they are propagated to the main flow and proceeded there
+**Dispatch nodes** operate on the current context to define which branch should be activated and do not add any data or functions to it. They pick the corresponding branch, execute it, and push the resulted context to the next step. If an error happens on any step they are propagated to the main flow and proceeded there. Speaking other words dispatcher choose and insert some linked list (branch) into the main linked list. 
 
 The **branch** itself should be the instance of [Rail](https://github.com/andriy-baran/steel_wheel/wiki/Rail) class to execute its role properly. 
 ```ruby
