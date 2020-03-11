@@ -1,5 +1,5 @@
 Some use cases in web development.
-* Typical 
+* [Algorithm of MVC controller](https://github.com/andriy-baran/steel_wheel/wiki/Algorithm-of-MVC-controller)
 * Adapters for controllers in MVC frameworks
 * Getting started on Rails
    * Operation programming interface
