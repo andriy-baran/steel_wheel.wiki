@@ -19,3 +19,5 @@ class Rail
   include SteelWheel::Composite[:outputs]
 end
 ```
+
+Please check [rail_spec.rb](https://github.com/andriy-baran/steel_wheel/blob/master/spec/steel_wheel/rail_spec.rb) for more examples
