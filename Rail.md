@@ -62,5 +62,64 @@ end
 Class.new(MyOperation).from(:array).to(:xml)
 ```
 More exaples you can find in
-[rail/rail_inputs_spec.rb](https://github.com/andriy-baran/steel_wheel/blob/master/spec/steel_wheel/rail/rail_inputs_spec.rb) [rail/rail_outputs_spec.rb] and (https://github.com/andriy-baran/steel_wheel/blob/master/spec/steel_wheel/rail/rail_outputs_spec.rb)
+[rail/rail_inputs_spec.rb](https://github.com/andriy-baran/steel_wheel/blob/master/spec/steel_wheel/rail/rail_inputs_spec.rb) and [rail/rail_outputs_spec.rb](https://github.com/andriy-baran/steel_wheel/blob/master/spec/steel_wheel/rail/rail_outputs_spec.rb)
 ## Callbacks
+Are part of internal programming interface and provide the way to handle success/failure cases.
+```ruby
+class MyOperation < SteelWheel::Rail
+  controller :preparation
+
+  preparation_controller do
+    include ActiveMolel::Validations # Only this is supported for now 
+
+    validate { errors.add(:field, 'missing') }
+  end
+
+  def on_failure(step)
+    step #=> :preparation
+    # given is a reader for the current context 
+    object = given.errors
+    result.text = object.to_json
+  end
+
+  def on_success
+   # given is a reader for the current context 
+    object = given.call
+    result.text = object.to_json
+  end
+end
+```
+Alternative callback looks like this 
+```ruby
+class MyOperation < SteelWheel::Rail
+  def on_mash_failure        # Priority 0
+    # Handle this
+  end
+
+  def on_preparation_failure # Priority 0
+    # Handle this
+  end
+
+  def on_failure(step)       # Priority 1
+
+  end
+end
+```
+In case when output logic requires specific procedures, this sort of callbacks should be defined on output class. If they are not defined then the operation's callbacks are triggered (chain of responsibility).
+```ruby
+class MyOperation < SteelWheel::Rail
+  json_output do
+    def on_authorize_failure(given) # Priority 0
+      # Handle this
+    end
+
+    def on_failure(given, step)     # Priority 1
+      # Handle this
+    end
+
+    def on_success(given)           # Priority 0
+      # Handle this
+    end
+  end
+end
+```
