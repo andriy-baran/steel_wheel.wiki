@@ -14,7 +14,7 @@ Here you'll find explanations of basic concepts required to use a new approach i
     3. [New functions](https://github.com/andriy-baran/steel_wheel/wiki/New-functions)
        * [Cascade wrapping with a delegation](https://github.com/andriy-baran/steel_wheel/wiki/Cascade-wrapping-with-a-delegation)
 
-2. Application of composites
+2. [Application of composites](https://github.com/andriy-baran/steel_wheel/wiki/Application-of-composites)
     
     1. [Web frameworks](https://github.com/andriy-baran/steel_wheel/wiki/Web-frameworks) 
        * [Algorithm of MVC controller](https://github.com/andriy-baran/steel_wheel/wiki/Algorithm-of-MVC-controller)
