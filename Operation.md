@@ -23,7 +23,7 @@ class SteelWheel::Operation < SteelWheel::Rail
   end
 
   finish_controller {} # this will be the last
-  left_branch {} # executed[Rail](https://github.com/andriy-baran/steel_wheel/wiki/Rail) on dispatch
+  left_branch {} # executed on dispatch
   right_branch {} # executed on dispatch
 end 
 ```
