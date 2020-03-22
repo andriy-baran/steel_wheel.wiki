@@ -1,1 +1,1 @@
-[More code examples](https://github.com/andriy-baran/steel_wheel/tree/master/spec/steel_wheel) | [Wiki home](https://github.com/andriy-baran/steel_wheel/wiki) |
+[More code examples](https://github.com/andriy-baran/steel_wheel/tree/master/spec/steel_wheel) | [Wiki home](https://github.com/andriy-baran/steel_wheel/wiki) | [Rail](https://github.com/andriy-baran/steel_wheel/wiki/Rail)
