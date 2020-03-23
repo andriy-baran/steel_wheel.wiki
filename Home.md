@@ -1,7 +1,5 @@
 Welcome to the steel_wheel wiki!
 
-We glad to see that you are interested in our movement for better development experience.
-
 Here you'll find explanations of basic concepts required to use a new approach in everyday development.
 
 1. [Composites](https://github.com/andriy-baran/steel_wheel/wiki/Composites)
